@@ -29,7 +29,7 @@ credit-risk-prediction-model/
 │   ├── bank_c/
 │   ├── bank_d/
 │   ├── bank_e/
-│   ├── models/
+│   ├── src/
 │   │   ├── global_train.py
 │   │   ├── neural_network.py
 │   │   ├── preprocessor.py
@@ -37,7 +37,7 @@ credit-risk-prediction-model/
 │   └── run_all.py
 │
 ├── server/
-│   └── models/
+│   └── src/
 │       ├── federated_aggregator.py
 │       ├── train.py
 │       ├── neural_network.py
@@ -75,6 +75,7 @@ credit-risk-prediction-model/
 * **data/** – Stores raw and processed datasets.
 * **notebooks/** – End-to-end data preprocessing, feature engineering, model training, and evaluation notebooks.
 * **models/** – Saved machine learning pipelines and preprocessing artifacts.
+* **src/** – Source code
 * **base_config.yaml** – Global project configuration.
 * **requirements.txt** – Python package dependencies.
 
@@ -99,7 +100,7 @@ pip install -r requirements.txt
 Navigate to the client folder and run:
 ```bash
 cd client
-python -m models.global_train
+python -m src.global_train
 ```
 This step generates the initial global model weights and preprocesses the data.
 
@@ -118,14 +119,14 @@ global_preprocessor.joblib
 
 to:
 ```text
-server/models/
+server/src/
 ```
 
 ### 7. Train the Federated Server Model
 Navigate to the server folder and run:
 ```bash
 cd ../server
-python -m models.train
+python -m src.train
 ```
 This step aggregates the client models and generates the final global model.
 
