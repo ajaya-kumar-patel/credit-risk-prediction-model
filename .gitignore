@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env/
+
+# Data (VERY IMPORTANT for ML projects)
+data/
+clients/**/data/
+*.csv
+*.parquet
+*.feather
+*.arrow
+*.csv.gz
+
+# Models (large files)
+*.joblib
+*.pkl
+*.h5
+*.pt
+*.pth
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store

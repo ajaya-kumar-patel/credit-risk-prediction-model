@@ -1,0 +1,16 @@
+paths:
+    raw_data: "../data/raw/accepted_2007_to_2018Q4.csv.gz"
+    processed_data: "../data/processed/"
+    saved_models: "../models/"
+    results: "../logs/results/"
+    plots: "../logs/plots/"
+ 
+preprocessing:
+    feature_selection_param:
+        iv_bound: 0.0
+    
+    missing:
+        max_row_loss_ratio: 0.01            # max allowed % of rows to lose (1%)
+        max_column_missing_ratio: 0.65      # drop columns with >65% missing
+        missing_flag_ratio: 0.20            # add missing indicator if >20% missing
+        simple_impute_ratio: 0.20           # median/mode if <=20% missing

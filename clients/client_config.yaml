@@ -1,0 +1,13 @@
+paths:
+    raw_data: "../data/raw/accepted_2007_to_2018Q4.csv.gz"
+    processed_data: "../data/processed/"
+    saved_models: "../models/"
+    results: "../logs/results/"
+    plots: "../logs/plots/"
+ 
+nnParameters:
+    epochs: 10
+    class_weight:
+        0: 1.0
+        1: 2.0
+    
